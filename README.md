@@ -252,6 +252,8 @@ Resource for everything related to UI / UX. Contributions are welcome, just do a
 
   * [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) - Check WCAG contrast ratios.
 
+  * [Photo Tool Shed Color Palette Generator](https://phototoolshed.com/color-palette-generator/)
+
   ### Icons
 
   * [GMD: Icons](https://www.google.com/design/spec/style/icons.html#)
