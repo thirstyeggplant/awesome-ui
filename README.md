@@ -185,6 +185,8 @@ Resource for everything related to UI / UX. Contributions are welcome, just do a
 
   * [Relume](https://www.relume.io/) - AI sitemaps and wireframes for marketing sites.
 
+  * [Tattoo Stencil Online](https://tattoostencilonline.com/) - Browser-based photo-to-stencil line-art converter, 36-font lettering studio, and local virtual skin try-on.
+
 
 # Wireframing Tools
 
