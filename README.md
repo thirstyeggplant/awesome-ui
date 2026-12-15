@@ -251,6 +251,7 @@ Resource for everything related to UI / UX. Contributions are welcome, just do a
   * [Tailwind CSS Colors](https://tailwindcss.com/docs/colors) - The default Tailwind palette.
 
   * [WebAIM Contrast Checker](https://webaim.org/resources/contrastchecker/) - Check WCAG contrast ratios.
+  * [Everyone's Design](https://everyonesdesign.pages.dev/) - Design tokens for 76 brands: colour palettes, typography scales and radius ladders as CSS custom properties or JSON, free with no sign-up.
 
   ### Icons
 
@@ -448,7 +449,6 @@ Resource for everything related to UI / UX. Contributions are welcome, just do a
   * [Content Design London: Readability Guidelines](https://readabilityguidelines.co.uk/)
 
   * [Mailchimp Content Style Guide](https://styleguide.mailchimp.com/)
-  * [Everyone's Design](https://everyonesdesign.pages.dev/) - Design tokens for 76 brands: colour palettes, typography scales and radius ladders as CSS custom properties or JSON, free with no sign-up.
 
 # Layout
 Layout categories
