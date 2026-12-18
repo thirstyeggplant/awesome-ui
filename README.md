@@ -513,6 +513,8 @@ Layout categories
 
   * [shadcn/ui](https://ui.shadcn.com/) - Copy-in components built on Radix and Tailwind.
 
+  * [Gelatin UI](https://gelatinui.com/) - React components and dashboard blocks distributed as editable source through shadcn.
+
   * [Radix UI](https://www.radix-ui.com/) - Unstyled, accessible React primitives.
 
   * [React Aria](https://react-spectrum.adobe.com/react-aria/) - Accessible UI primitives from Adobe.
