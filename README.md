@@ -561,6 +561,7 @@ Animation Categories
 ### Drawing
 
   * [Draw Space: Drawing](https://www.drawspace.com/lessons)
+  * [Free Graph Paper](https://freegraphpaper.org/) - Printable grid, dot, isometric, and engineering graph paper generator (PDF/SVG, free with no signup).
 
 ### UX Design
 
