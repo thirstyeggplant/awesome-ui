@@ -793,6 +793,8 @@ Animation Categories
 
   * [ux design from the 90's](http://techcrunch.com/2016/05/28/what-ux-designers-can-learn-from-1990s-japanese-video-games/)
 
+  * [Lookjar: Gallery of real screens from well-known products, copyable as a prompt, code or Figma layers.](https://lookjar.com)
+
 # Checklist
 
   * [UX checklist](http://www.uxcheck.co/)
