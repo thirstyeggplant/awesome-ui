@@ -185,6 +185,8 @@ Resource for everything related to UI / UX. Contributions are welcome, just do a
 
   * [Relume](https://www.relume.io/) - AI sitemaps and wireframes for marketing sites.
 
+  * [DESIGN:OS Studio](https://jangtrinh.github.io/design-os-studio/) - Free native Rust desktop UI design editor that opens local .fig files, exports 8 code targets in Dev Mode, and lets coding agents inspect and edit the open canvas over a 39-tool local MCP server (source-available, PolyForm Shield).
+
 
 # Wireframing Tools
 
