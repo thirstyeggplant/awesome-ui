@@ -590,6 +590,8 @@ Animation Categories
 
   * [View Transitions API (MDN)](https://developer.mozilla.org/en-US/docs/Web/API/View_Transition_API)
 
+  * [Awesome UI Motion](https://github.com/dxstudiobiz-oss/awesome-ui-motion) - 100 zero-dependency CSS/HTML UI motion presets with exact timing tokens and copy-ready AI porting prompts.
+
 # Resources
 
   * [growth supply](http://growth.supply/free/design-code/)
