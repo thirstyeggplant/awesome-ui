@@ -765,6 +765,8 @@ Animation Categories
 
   * [Mobbin: Library of real app and web screens and flows.](https://mobbin.com/)
 
+  * [Marvlous: Real app and website screens, with onboarding and paywall flows.](https://www.marvlous.com/)
+
   * [Refero: Searchable UI design references.](https://refero.design/)
 
   * [Godly: Astronomically good web design inspiration.](https://godly.website/)
